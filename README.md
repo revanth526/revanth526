@@ -1,5 +1,5 @@
 ## Hi there 👋
-# 💫 About Me:
+#  About Me:
 🎓 Computer Science Student at  Lovely Professional University<br>💻 Passionate about Software Development & Web Technologies<br>🚀 Aspiring Full-Stack Developer<br>🛠️ Building projects, learning new technologies, and turning ideas into reality<br>
 
 
