@@ -1,19 +1,72 @@
-## Hi there 👋
-#  About Me:
-🎓 Computer Science Student at  Lovely Professional University<br>💻 Passionate about Software Development & Web Technologies<br>🚀 Aspiring Full-Stack Developer<br>🛠️ Building projects, learning new technologies, and turning ideas into reality<br>
+<h1 align="center">B Revanth Kumar</h1>
 
+<p align="center">
+  <strong>Software Engineer &nbsp;|&nbsp; Full-Stack Developer</strong><br>
+  I build full-stack web applications that turn operational problems into reliable, well-structured software.
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/revanthkumar206/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rkrevanth07@gmail.com) 
+## Connect
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=revanth526&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=revanth526&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=revanth526&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/revanthkumar206/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rkrevanth07@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/revanth526)
 
 ---
-[![](https://komarev.com/ghpvc/?username=revanth526&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About
+
+I'm a B.Tech Computer Science and Engineering student at Lovely Professional University, focused on full-stack web development. I'm most interested in the parts of an application that sit behind the interface: data modelling, authentication and role-based access, API design, and keeping systems consistent as they grow.
+
+My recent projects target campus dining operations, a domain where queueing, multi-role access, and food-waste tracking become concrete engineering problems. I build and deploy complete applications, from the database schema to the live interface, and I write code intended to stay maintainable.
+
+## Technical Skills
+
+| Area | Technologies |
+| :-- | :-- |
+| **Languages** | <img alt="C, Java, JavaScript, TypeScript" src="https://skillicons.dev/icons?i=c,java,js,ts"> |
+| **Frontend** | <img alt="React, Next.js, Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,tailwind"> |
+| **Backend** | <img alt="Node.js, Express.js, Socket.IO" src="https://skillicons.dev/icons?i=nodejs,express,socketio"><br>Next.js API routes · JWT authentication · Zod |
+| **Databases** | <img alt="PostgreSQL, Prisma, MongoDB, MySQL" src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,mysql"> |
+| **Tools & Platforms** | <img alt="Git, GitHub, GitHub Actions, Vercel" src="https://skillicons.dev/icons?i=git,github,githubactions,vercel"><br>Neon |
+
+## Featured Projects
+
+### [Messhall: Campus Dining & Mess Management System](https://github.com/revanth526/Messhall-Next)
+
+A role-based web platform for running campus dining, with separate access for students, mess staff, and administrators.
+
+- **Problem:** campus dining involves several groups who need different views of, and permissions over, the same data.
+- **Stack:** Next.js 15, React 19, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon, JWT (jose), bcryptjs, Zod
+- **Links:** [Repository](https://github.com/revanth526/Messhall-Next) · [Live demo](https://messhall-next.vercel.app/)
+
+### [Smart Mess Queue & Food Waste Optimization Platform](https://github.com/revanth526/Smart-Mess-Queue)
+
+A team project: a full-stack application for college dining that combines meal booking, real-time queue management, demand tracking, and food-waste analytics.
+
+- **Problem:** long waiting times and poorly informed food preparation in hostel mess operations.
+- **Highlights:** separate student and mess-administrator access, live queue updates over Socket.IO, strict data isolation between messes.
+- **Stack:** Node.js, Socket.IO <!-- TODO: add the remaining client/server stack from package.json -->
+- **Links:** [Repository](https://github.com/revanth526/Smart-Mess-Queue) · [Live demo](https://client-sooty-ten-21.vercel.app/login)
+
+## GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/revanth526">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=revanth526&theme=dark&hide_border=true&background=00000000">
+      <img height="170" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=revanth526&theme=default&hide_border=true">
+    </picture>
+  </a>
+  <a href="https://github.com/revanth526?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=revanth526&layout=compact&theme=dark&hide_border=true&bg_color=00000000">
+      <img height="170" alt="Most used languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=revanth526&layout=compact&theme=default&hide_border=true">
+    </picture>
+  </a>
+</p>
+
+## Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/revanthkumar206/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:rkrevanth07@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/revanth526"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
