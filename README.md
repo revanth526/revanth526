@@ -1,169 +1,91 @@
-# Hi, I'm Mugal Samrat 👋
+\<h1 align="center">B Revanth Kumar\</h1>\
+\
+\<p align="center">\
+&#x20; \<strong>Software Engineer \&nbsp;|\&nbsp; Full-Stack Developer\</strong>\<br>\
+&#x20; I build full-stack web applications that turn operational problems into reliable, well-structured software.\
+\</p>\
+\
+\## Connect\
+\
+[![LinkedIn]\(https\://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]\(https\://www.linkedin.com/in/revanthkumar206/) [![email]\(https\://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)]\(mailto:rkrevanth07@gmail.com) [![GitHub]\(https\://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)]\(https\://github.com/revanth526)\
+\
+\---\
+\
+\## About\
+\
+I'm a B.Tech Computer Science and Engineering student at Lovely Professional University, focused on full-stack web development. I'm most interested in the parts of an application that sit behind the interface: data modelling, authentication and role-based access, API design, and keeping systems consistent as they grow.\
+\
+My recent projects target campus dining operations, a domain where queueing, multi-role access, and food-waste tracking become concrete engineering problems. I build and deploy complete applications, from the database schema to the live interface, and I write code intended to stay maintainable.\
+\
+\## Technical Skills\
+\
+\| Area | Technologies |\
+\| :-- | :-- |\
+\| \*\*Languages\*\* | \<img alt="C, Java, JavaScript, TypeScript" src="https\://skillicons.dev/icons?i=c,java,js,ts"> |\
+\| \*\*Frontend\*\* | \<img alt="React, Next.js, Tailwind CSS" src="https\://skillicons.dev/icons?i=react,nextjs,tailwind"> |\
+\| \*\*Backend\*\* | \<img alt="Node.js, Express.js, Socket.IO" src="https\://skillicons.dev/icons?i=nodejs,express,socketio">\<br>Next.js API routes · JWT authentication · Zod |\
+\| \*\*Databases\*\* | \<img alt="PostgreSQL, Prisma, MongoDB, MySQL" src="https\://skillicons.dev/icons?i=postgres,prisma,mongodb,mysql"> |\
+\| \*\*Tools & Platforms\*\* | \<img alt="Git, GitHub, GitHub Actions, Vercel" src="https\://skillicons.dev/icons?i=git,github,githubactions,vercel">\<br>Neon |\
+\
+\## Featured Projects\
+\
+\### [Messhall: Campus Dining & Mess Management System]\(https\://github.com/revanth526/Messhall-Next)\
+\
+A role-based web platform for running campus dining, with separate access for students, mess staff, and administrators.\
+\
+\- \*\*Problem:\*\* campus dining involves several groups who need different views of, and permissions over, the same data.\
+\- \*\*Stack:\*\* Next.js 15, React 19, TypeScript, Tailwind CSS, PostgreSQL, Prisma, Neon, JWT (jose), bcryptjs, Zod\
+\- \*\*Links:\*\* [Repository]\(https\://github.com/revanth526/Messhall-Next) · [Live demo]\(https\://messhall-next.vercel.app/)\
+\
+\### [Smart Mess Queue & Food Waste Optimization Platform]\(https\://github.com/revanth526/Smart-Mess-Queue)\
+\
+A team project: a full-stack application for college dining that combines meal booking, real-time queue management, demand tracking, and food-waste analytics.\
+\
+\- \*\*Problem:\*\* long waiting times and poorly informed food preparation in hostel mess operations.\
+\- \*\*Highlights:\*\* separate student and mess-administrator access, live queue updates over Socket.IO, strict data isolation between messes.\
+\- \*\*Stack:\*\* Node.js, Socket.IO \<!-- TODO: add the remaining client/server stack from package.json -->\
+\- \*\*Links:\*\* [Repository]\(https\://github.com/revanth526/Smart-Mess-Queue) · [Live demo]\(https\://client-sooty-ten-21.vercel.app/login)\
+\
+\## GitHub Activity\
+\
+\<p align="center">\
+&#x20; \<a href="https\://github.com/revanth526">\
+&#x20;   \<picture>\
+&#x20;     \<source media="(prefers-color-scheme: dark)" srcset="https\://streak-stats.demolab.com/?user=revanth526&theme=dark&hide_border=true&background=00000000">\
+&#x20;     \<img height="170" alt="GitHub contribution streak" src="https\://streak-stats.demolab.com/?user=revanth526&theme=default&hide_border=true">\
+&#x20;   \</picture>\
+&#x20; \</a>\
+&#x20; \<a href="https\://github.com/revanth526?tab=repositories">\
+&#x20;   \<picture>\
+&#x20;     \<source media="(prefers-color-scheme: dark)" srcset="https\://github-readme-stats.shion.dev/api/top-langs/?username=revanth526&layout=compact&theme=dark&hide_border=true&bg_color=00000000">\
+&#x20;     \<img height="170" alt="Most used languages" src="https\://github-readme-stats.shion.dev/api/top-langs/?username=revanth526&layout=compact&theme=default&hide_border=true">\
+&#x20;   \</picture>\
+&#x20; \</a>\
+\</p>\
+\
+\## Connect\
+\
+\<p>\
+&#x20; \<a href="https\://www.linkedin.com/in/revanthkumar206/">\<img alt="LinkedIn" src="https\://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">\</a>\
+&#x20; \<a href="mailto:rkrevanth07@gmail.com">\<img alt="Email" src="https\://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">\</a>\
+&#x20; \<a href="https\://github.com/revanth526">\<img alt="GitHub" src="https\://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">\</a>\
+\</p>\
 
-\<h3 align="center">Full-Stack Developer | Software Engineer\</h3>
 
-\<p align="center">
-&#x20; I enjoy building practical web applications, solving real-world problems, and creating clean, reliable software. I'm interested in full-stack development, backend engineering, and AI-powered applications.
-\</p>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/mugal-jhinjha-/](https://www.linkedin.com/in/mugal-jhinjha-/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="mailto\:mugaljhinjha\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/mugal-7993](https://github.com/mugal-7993)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-\</p>
 
----
 
-## 👨‍💻 About Me
 
-I'm Mugal Samrat, a developer interested in building modern web applications and solving practical engineering problems.
 
-My focus areas include:
 
-- Full-stack web development and responsive user interfaces.
-- Backend development and REST API design.
-- Building interactive applications using JavaScript and Python.
-- AI-powered applications and intelligent text-processing tools.
-- Writing maintainable, reusable, and structured code.
-- Learning new technologies and improving problem-solving skills.
 
-I enjoy taking an idea from concept to implementation and continuously improving the way applications are designed and developed.
 
----
+Replace the name with
 
-## 🛠️ Technical Skills
-
-| Category              | Technologies                                         |
-| --------------------- | ---------------------------------------------------- |
-| Programming Languages | JavaScript, Python, HTML5, CSS3                      |
-| Frontend Development  | HTML, CSS, JavaScript, Responsive Web Design         |
-| Backend Development   | Node.js, Express.js                                  |
-| Python Development    | Streamlit, Python Libraries                          |
-| AI & Machine Learning | LLM APIs, Sentence Transformers, Semantic Similarity |
-| Algorithms            | Data Structures, DFS, Graph Algorithms               |
-| Styling               | CSS3, Tailwind CSS                                   |
-| Tools & Platforms     | Git, GitHub, VS Code, Vercel                         |
-
-### Technology Stack
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,tailwind,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,python,nodejs,express,tailwind,git,github,vscode)" alt="Technology stack"> \</p>
-
----
-
-## 🚀 Featured Projects
-
-### 1. Virtual Classroom Platform for Interactive Learning
-
-A web-based virtual classroom platform designed to support interactive learning and online collaboration.
-
-**Key Features:**
-
-- Interactive classroom interface.
-- Learning resources and educational content.
-- Server-side functionality using Express.js.
-- Responsive web interface.
-- Dedicated pages for classroom-related activities.
-
-**Technology Stack:** HTML5, CSS3, JavaScript, Node.js, Express.js.
-
-**Project Links:**
-
-- [GitHub Repository](https://github.com/mugal-7993/Virtual-Classroom-Platform-for-Interactive-Learning)
-- [Live Demo](https://virtualclassroommg.vercel.app/)
-
-### 2. EduSphere – Next-Gen Virtual Classroom
-
-An educational web platform designed to provide structured learning resources, interactive classroom features, and development tools.
-
-**Key Features:**
-
-- Structured web development curriculum.
-- Interactive learning resources.
-- Classroom and collaboration interfaces.
-- Quizzes and progress-related features.
-- Built-in development tools and learning materials.
-
-**Technology Stack:** HTML5, CSS3, JavaScript, Node.js, Express.js.
-
-**Project Links:**
-
-- [GitHub Repository](https://github.com/mugal-7993/EduSphere)
-
-### 3. Automated Deadlock Detection Tool
-
-A browser-based operating systems project that detects deadlocks using Wait-For Graph construction and Depth-First Search (DFS).
-
-**Key Features:**
-
-- Process and resource management.
-- Wait-For Graph construction.
-- Automated deadlock detection.
-- DFS-based cycle detection.
-- Interactive graph visualization.
-- Deadlock cycle highlighting.
-- JSON report export.
-
-**Technology Stack:** HTML5, CSS3, JavaScript, SVG, Graph Algorithms.
-
-**Project Links:**
-
-- [GitHub Repository](https://github.com/mugal-7993/deadlockdetector)
-
-### 4. ToneShift – AI-Powered Text Rewriter
-
-An AI-powered text rewriting application that adapts written content to different tones, audiences, and writing styles while checking semantic similarity.
-
-**Key Features:**
-
-- Multiple writing tones and audience options.
-- Short, medium, and long output controls.
-- AI-powered text rewriting.
-- Original and rewritten text comparison.
-- Semantic similarity checking.
-- Copy and download rewritten content.
-
-**Technology Stack:** Python, Streamlit, LLM APIs, Sentence Transformers, scikit-learn.
-
-**Project Links:**
-
-- [GitHub Repository](https://github.com/mugal-7993/ToneShift)
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mugal-7993&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=mugal-7993\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub statistics">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mugal-7993&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mugal-7993\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages">
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=mugal-7993&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mugal-7993\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak">
-\</p>
-
----
-
-## 🎯 Current Focus
-
-- Improving full-stack development skills.
-- Building scalable backend applications.
-- Learning better API design and application architecture.
-- Exploring AI integration in web applications.
-- Strengthening Data Structures and Algorithms.
-- Building projects that solve practical problems.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, collaborating on projects, and learning from the developer community.
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/mugal-jhinjha-/](https://www.linkedin.com/in/mugal-jhinjha-/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Mugal%20Samrat-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Mugal%20Samrat-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">   \</a>   \<a href="mailto\:mugaljhinjha\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-mugaljhinjha-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-mugaljhinjha-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">   \</a>   \<a href="[https://github.com/mugal-7993](https://github.com/mugal-7993)">     \<img src="[https://img.shields.io/badge/GitHub-mugal--7993-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-mugal--7993-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a> \</p>
-
-\<p align="center">   \<b>Thanks for visiting my profile! ⭐\</b> \</p>
+1. &#x20; [https://www.linkedin.com/in/mugal-jhinjha-/](https://www.linkedin.com/in/mugal-jhinjha-/)  linkedin link
+2. mugaljhinjha@gmail.com   replace the mail&#x20;
+3. [https://github.com/mugal-7993](https://github.com/mugal-7993)  replace the gir hub link&#x20;
+4. Repalce the name with Mugal Samrat&#x20;
+5. Check all the git account and add the essntial things for Full stack Developer projects as give above&#x20;
+6. Final recheck all the link do the replace correct links and project details&#x20;
+7. Need a error less README.md file
