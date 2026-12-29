@@ -54,4 +54,10 @@ A team project: a full-stack application for college dining that combines meal b
 ---
 [![](https://komarev.com/ghpvc/?username=revanth526&icon=0&color=0)](https://visitcount.itsvg.in)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
+
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
