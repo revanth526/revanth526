@@ -46,19 +46,12 @@ A team project: a full-stack application for college dining that combines meal b
 - **Stack:** Node.js, Socket.IO <!-- TODO: add the remaining client/server stack from package.json -->
 - **Links:** [Repository](https://github.com/revanth526/Smart-Mess-Queue) · [Live demo](https://client-sooty-ten-21.vercel.app/login)
 
-## GitHub Activity
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=revanth526&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=revanth526&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=revanth526&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-<p align="center">
-  <a href="https://github.com/revanth526">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=revanth526&theme=dark&hide_border=true&background=00000000">
-      <img height="170" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=revanth526&theme=default&hide_border=true">
-    </picture>
-  </a>
-  <a href="https://github.com/revanth526?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
-      <img height="170" alt="Most used languages" src="./profile/top-langs-light.svg">
-    </picture>
-  </a>
-</p>
+---
+[![](https://komarev.com/ghpvc/?username=revanth526&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
